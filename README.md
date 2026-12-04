@@ -7,7 +7,7 @@ A LaTeX configuration.
 
 [![LaTeX2e Version](https://img.shields.io/static/v1?label=LaTeX2e&message=2025-11-01&color=blue)](https://www.latex-project.org/)
 [![pdfTeX Version](https://img.shields.io/static/v1?label=pdfTeX&message=3.141592653-2.6-1.40.29&color=blue)](https://www.tug.org/texlive/)
-[![LuaHBTeX Version](https://img.shields.io/static/v1?label=LuaTeX&message=1.14.0&color=blue)](http://www.luatex.org/)
+[![LuaHBTeX Version](https://img.shields.io/static/v1?label=LuaTeX&message=1.24.0&color=blue)](http://www.luatex.org/)
 
 [![minted Version](https://img.shields.io/static/v1?label=minted&message=2.5&color=orange)](https://github.com/gpoore/minted.git)
 [![ChemFig Version](https://img.shields.io/static/v1?label=ChemFig&message=1.53&color=blue)](https://ctan.org/pkg/chemfig)
