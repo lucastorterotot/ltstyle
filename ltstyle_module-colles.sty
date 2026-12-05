@@ -45,14 +45,16 @@
 \newcommand{\elevecolle}[1]{} %used for colles
 
 \newcounter{elevecompteur}
+\makeatletter
 \def\EnableColleSpecialLabels{%
         \let\defaultlabel\label
         \renewcommand{\label}[1]{\defaultlabel{\arabic{elevecompteur}-##1}}
+        \let\ltx@label\label
         \let\defaultref\ref
         \renewcommand{\ref}[1]{\ifref{\arabic{elevecompteur}-##1}{\defaultref{\arabic{elevecompteur}-##1}}{\defaultref{##1}}}
         \renewcommand{\eqref}[1]{(\ifref{\arabic{elevecompteur}-##1}{\defaultref{\arabic{elevecompteur}-##1}}{\defaultref{##1}})} % problems with equation environment
-        \makeatother
 }
+\makeatother
 
 \ifthenelse{\equal{\PackageOption}{colle}}{
 \renewcommand{\elevecolle}[1]{%\penalty-500
