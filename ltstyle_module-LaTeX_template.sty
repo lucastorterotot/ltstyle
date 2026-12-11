@@ -70,12 +70,12 @@
 
   \def\rfootTSVP{%
       \ifthenelse{\equal{\thepage}{\pageref{LastPage}}}{\def\TSVPstr{}}{}%
-      \vspace{-2\baselineskip}
+      \vspace{-1.32\baselineskip}
       \strut\vadjust{%
           \kern-\dp\strutbox\rlap{%
               \smash{\parbox[c]{\textwidth}{~\hfill\TSVPstr}}%
           }%
-          \kern\marginparsep\vspace{-9.5pt}\vspace{\baselineskip}%
+          \kern\marginparsep\vspace{-9.5pt}\vspace{1.2\baselineskip}%
       }%
 
   }
