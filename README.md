@@ -63,12 +63,12 @@ Go in `<pygments.__path__>/styles/` and do
 ```
 for f in $(ls ~/texmf/tex/latex/ltstyle/pygments_styles/); do ln -sf ~/texmf/tex/latex/ltstyle/pygments_styles/$f $f ; done
 ```
-Then, in the `styles/__init__.py`, add for each style lines like for example
+Then, in `styles/_mapping.py`, add for each style lines like for example
 ```
-'ltstyletangodark': 'ltstyletangodark::ltTangodarkStyle',
-'ltstyleemacs': 'ltstyleemacs::ltEmacsStyle',
+'LtstyleemacsStyle': ('pygments.styles.ltstyleemacs', 'ltemacs', ()),
+'LtstyletangodarkStyle': ('pygments.styles.ltstyletangodark', 'lttangodark', ()),
 ```
-in the `STYLE_MAP` dictionnary. The last names (`ltTangodarkStyle`, `ltEmacsStyle`) can be found in the styles files from this repository.
+in the `STYLES` dictionnary.
 ## Usage
 ### Guides
 Documentation will be published later.

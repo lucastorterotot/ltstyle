@@ -8,10 +8,14 @@ from pygments.token import Keyword, Name, Comment, String, Error, \
      Number, Operator, Generic, Whitespace, Punctuation, Other, Literal
 
 
-class ltTangodarkStyle(Style):
+__all__ = ['ltTangoDarkStyle']
+
+
+class LtstyletangodarkStyle(Style):
     """
     ltstyle dark theme based on the tango dark palette.
     """
+    name = 'lttangodark'
 
     # work in progress...
 

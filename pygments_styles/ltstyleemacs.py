@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
 """
-    pygments.styles.emacs
+    pygments.styles.ltemacs
     ~~~~~~~~~~~~~~~~~~~~~
 
     A highlighting style for Pygments, inspired by Emacs.
 
-    :copyright: Copyright 2006-2017 by the Pygments team, see AUTHORS.
+    :copyright: Copyright 2006-present by the Pygments team, see AUTHORS.
     :license: BSD, see LICENSE for details.
 """
 
@@ -14,10 +14,14 @@ from pygments.token import Keyword, Name, Comment, String, Error, \
      Number, Operator, Generic, Whitespace
 
 
-class ltEmacsStyle(Style):
+__all__ = ['ltEmacsStyle']
+
+
+class LtstyleemacsStyle(Style):
     """
     The default style (inspired by Emacs 22).
     """
+    name = 'ltemacs'
 
     background_color = "#f8f8f8"
     default_style = ""
