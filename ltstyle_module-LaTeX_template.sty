@@ -70,7 +70,7 @@
   \setlength{\footskip}{1cm+.75\baselineskip}
 
   \def\rfootTSVP{%
-      \ifthenelse{\equal{\thepage}{\pageref{LastPage}}}{\def\TSVPstr{}}{}%
+      \ifthenelse{\equal{\thepage}{\sujetcompletendpage}}{\def\TSVPstr{}}{}%
       \vspace{-1.32\baselineskip}
       \strut\vadjust{%
           \kern-\dp\strutbox\rlap{%
