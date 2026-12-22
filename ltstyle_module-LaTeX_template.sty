@@ -50,6 +50,7 @@
 \makeatletter
 \@ifclassloaded{beamer}{}{\setcounter{secnumdepth}{3}\setcounter{tocdepth}{2}}
 
+\ifx \sujetcompletendpage \undefined \def\sujetcompletendpage{0} \fi
 \@ifclassloaded{standalone}{\AtBeginDocument{\thispagestyle{empty}}}{
 \ifthenelse{\equal{\PackageOption}{default}\or\equal{\isbeamer}{true}}{}{
 \setlength{\voffset}{-1in}
@@ -69,7 +70,7 @@
   \setlength{\footskip}{1cm+.75\baselineskip}
 
   \def\rfootTSVP{%
-      \ifthenelse{\equal{\thepage}{\pageref{LastPage}}}{\def\TSVPstr{}}{}%
+      \ifthenelse{\equal{\thepage}{\sujetcompletendpage}}{\def\TSVPstr{}}{}%
       \vspace{-2\baselineskip}
       \strut\vadjust{%
           \kern-\dp\strutbox\rlap{%
